@@ -1,6 +1,6 @@
 # Brisqnex
 
-86 free online tools — PDF, image, text, developer & SEO tools, converters and calculators. No signup; most tools run in your browser.
+87 free online tools — PDF, image, text, developer & SEO tools, converters and calculators. No signup; most tools run in your browser.
 
 🌐 https://www.brisqnex.com
 
